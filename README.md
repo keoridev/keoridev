@@ -15,7 +15,17 @@
 
 ### Stack
 
-<img src="assets/stack.svg" width="100%" alt="Flutter, Dart, Kotlin, React, TypeScript, Supabase, Tailwind, Vite, Tauri, Python">
+**Mobile and desktop**
+
+<img src="assets/stack-mobile.svg" width="100%" alt="Flutter, Dart, Kotlin, BLoC, Dio, go_router, GetIt, Freezed, SQLite, media_kit">
+
+**Web**
+
+<img src="assets/stack-web.svg" width="100%" alt="React, TypeScript, Vite, Tailwind, Zod, Tauri, React Router, React Query, MUI, Radix UI, Zustand">
+
+**Backend and tools**
+
+<img src="assets/stack-backend.svg" width="100%" alt="Supabase, Firebase, PostgreSQL, Python, Git">
 
 ### Stats
 
