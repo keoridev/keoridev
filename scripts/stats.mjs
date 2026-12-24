@@ -62,7 +62,7 @@ const top = Object.entries(sizes).sort((a, b) => b[1] - a[1]).slice(0, 5);
 const total = top.reduce((sum, [, size]) => sum + size, 0) || 1;
 
 let out = "";
-[[cal.totalContributions, "contributions, last year"], [commits, "commits, last year"], [current, "day streak now"], [longest, "longest streak, days"]].forEach(([n, label], i) => {
+[[cal.totalContributions, "contributions, last year"], [commits, "public commits, last year"], [current, "day streak now"], [longest, "longest streak, days"]].forEach(([n, label], i) => {
   const x = 4 + i * 320, [face, side] = CAPS[i];
   out += cap(x, 22, 312, 150, 18, face, side, text(n, x + 156, 90, 60, 800, "middle").svg + text(label, x + 156, 128, 17, 600, "middle").svg);
 });
@@ -78,7 +78,7 @@ top.forEach(([name, size], i) => {
 });
 out += cap(4, 206, 1272, 110, 14, "#f4efff", "#a98fe8", `<clipPath id="bar"><rect x="44" y="214" width="1192" height="26" rx="13"/></clipPath><g clip-path="url(#bar)">${bar}</g>${legend}`);
 
-const alt = `${cal.totalContributions} contributions and ${commits} commits in the last year, current streak ${current} days, longest ${longest}. Languages: ${top.map(([n]) => n).join(", ")}`;
+const alt = `${cal.totalContributions} contributions and ${commits} public commits in the last year, current streak ${current} days, longest ${longest}. Languages: ${top.map(([n]) => n).join(", ")}`;
 mkdirSync("dist", { recursive: true });
 writeFileSync("dist/stats.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="${alt}"><title>${alt}</title>${out}</svg>`);
 console.log(alt);
